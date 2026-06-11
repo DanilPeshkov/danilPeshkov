@@ -1,0 +1,3 @@
+﻿"Name","Command","Location","User"
+"GoogleChromeAutoLaunch_D5F1551FD0C48A21877FF2E58631DA52","""C:\Program Files (x86)\Yandex\YandexBrowser\Application\browser.exe"" --shutdown-if-not-closed-by-system-restart","HKU\S-1-5-21-559745176-1840855226-1054830126-1001\SOFTWARE\Microsoft\Windows\CurrentVersion\Run","HOME-PC\Nikita"
+"YandexBrowserAutoLaunch_D5F1551FD0C48A21877FF2E58631DA52","""C:\Program Files (x86)\Yandex\YandexBrowser\Application\browser.exe"" --no-startup-window --atlogin-bgr-mark /prefetch:5","HKU\S-1-5-21-559745176-1840855226-1054830126-1001\SOFTWARE\Microsoft\Windows\CurrentVersion\Run","HOME-PC\Nikita"
